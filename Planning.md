@@ -12,7 +12,7 @@
 * ability to select difficulty: number of numbers to operate on and digits of numbers being adjustable (eg single, double, triple digits)
 * keep score for current session
 
-Programming Chunks
+# Programming Chunks
 ## current state
 * single red block on 2d canvas that is movable by mouse or touch, movable on x and y
 ## next steps
