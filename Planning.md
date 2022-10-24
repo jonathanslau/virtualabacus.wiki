@@ -18,6 +18,7 @@
 ## to get to a functional virtual abacus
 * change rectangle to a reddish/brown
 * change rectangle shape to diamond to be "close enough" to abacus beads (for the moment)
+* investigate and adjust for touch offsets (to improve perceived lag?)
 * adjust code to generate multiple canvas objects and keep their coordinates and sizes tracked in an array
 * function to prevent collision (do not want overlapping beads)
 * lock the available movement to only the y plane (up and down)
@@ -26,5 +27,6 @@
 * generate a static outline that confines the beads
 * write a function that tracks current position of beads and passes an integer value
 * write a function that aggregates all individual integers from beads to arrive at a total for the abacus
+* investigate how to handle multi touch (need to at least handle 2 touches at the same time)
 ## to get to the path practice section
 * tbd
