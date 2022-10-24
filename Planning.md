@@ -15,10 +15,16 @@
 # Programming Chunks
 ## current state
 * single red block on 2d canvas that is movable by mouse or touch, movable on x and y
-## next steps
+## to get to a functional virtual abacus
 * change rectangle to a reddish/brown
 * change rectangle shape to diamond to be "close enough" to abacus beads (for the moment)
 * adjust code to generate multiple canvas objects and keep their coordinates and sizes tracked in an array
-* function to prevent collision (do not want overlapping beads
+* function to prevent collision (do not want overlapping beads)
 * lock the available movement to only the y plane (up and down)
 * generate 4 columns of objects, 5 each
+* generate a static horizontal line that separates the top bead from the bottom 4
+* generate a static outline that confines the beads
+* write a function that tracks current position of beads and passes an integer value
+* write a function that aggregates all individual integers from beads to arrive at a total for the abacus
+## to get to the path practice section
+* tbd
