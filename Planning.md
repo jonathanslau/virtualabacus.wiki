@@ -19,7 +19,9 @@
 * ~~change rectangle to a reddish/brown 2022/10/24~~
 * ~~change rectangle shape to diamond to be "close enough" to abacus beads (for the moment) 2022/10/24~~
   * ~~achieve this by rotating the shape 45 degrees, but it requires first translating center point to the shape's center point~~
-  * the underlying "hitbox" for detecting movement will remain a square, but the image is rotated 45 degrees, probably ok for now
+  * the underlying "hitbox" for detecting movement will remain a square, but the image is rotated 45 degrees
+  * this means that there will be a small area that looks like it is part of the bead, but will not respond to movement, and vice versa
+  * probably ok for now
 * investigate and adjust for touch offsets (to improve perceived lag?)
 * ~~adjust code to generate multiple canvas objects and keep their coordinates and sizes tracked in an array 2022/10/24~~
 * function to prevent collision (do not want overlapping beads)
