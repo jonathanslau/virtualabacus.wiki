@@ -18,6 +18,10 @@
 ## to get to a functional virtual abacus
 * ~~change rectangle to a reddish/brown~~
 * change rectangle shape to diamond to be "close enough" to abacus beads (for the moment)
+  * achieve this by rotating the shape 45 degrees, but it requires first translating center point to the shape's center point
+  * however, this breaks the existing functionality for detecting whether the touch event was in the shape
+  * maybe it would be easier if I replaced fillRect with an image of a rotated rectangle, but continue to manage it as a rectangle in the code
+  * need to translate x/y bounds
 * investigate and adjust for touch offsets (to improve perceived lag?)
 * adjust code to generate multiple canvas objects and keep their coordinates and sizes tracked in an array
 * function to prevent collision (do not want overlapping beads)
