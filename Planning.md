@@ -16,7 +16,7 @@
 ## current state
 * single red block on 2d canvas that is movable by mouse or touch, movable on x and y
 ## to get to a functional virtual abacus
-* change rectangle to a reddish/brown
+* ~~change rectangle to a reddish/brown~~
 * change rectangle shape to diamond to be "close enough" to abacus beads (for the moment)
 * investigate and adjust for touch offsets (to improve perceived lag?)
 * adjust code to generate multiple canvas objects and keep their coordinates and sizes tracked in an array
