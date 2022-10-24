@@ -13,7 +13,7 @@
 * keep score for current session
 
 # Programming Chunks
-## current state
+## current state 2022/10/23
 * single red block on 2d canvas that is movable by mouse or touch, movable on x and y
 ## to get to a functional virtual abacus
 * ~~change rectangle to a reddish/brown 2022/10/24~~
@@ -25,6 +25,8 @@
 * investigate and adjust for touch offsets (to improve perceived lag?)
 * ~~adjust code to generate multiple canvas objects and keep their coordinates and sizes tracked in an array 2022/10/24~~
 * function to prevent collision (do not want overlapping beads)
+  * however, if beads are up against each other, then the moving bead should also move the bead it is coming into contact with
+  * will have to adjust top and bottom y boundaries due to the issue created by the rotations
 * lock the available movement to only the y plane (up and down)
 * generate 4 columns of objects, 5 each
 * generate a static horizontal line that separates the top bead from the bottom 4
