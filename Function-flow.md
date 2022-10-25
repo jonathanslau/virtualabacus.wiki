@@ -13,3 +13,4 @@ On mouse event
     * log current position of mouse, x, y
     * calculate difference in position from starting x, y
     * test for collision by calling is_shape_colliding()
+      * if colliding, then keep x, y position updated, but do not redraw
