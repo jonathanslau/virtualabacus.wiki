@@ -35,6 +35,7 @@
   * figure out best way to incorporate the static boundary logic within existing functions
 * generate 4 columns of objects, 5 each
 * write a function that tracks current position of beads and passes an integer value
+  * change bead colour when "active"
 * write a function that aggregates all individual integers from beads to arrive at a total for the abacus
 ## to get to the path practice section
 * tbd
