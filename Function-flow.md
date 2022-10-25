@@ -14,3 +14,13 @@ On mouse event
     * calculate difference in position from starting x, y
     * test for collision by calling is_shape_colliding()
       * if colliding, then keep x, y position updated, but do not redraw
+
+
+* collision logic
+  * are we going up or down?
+    * up
+      * test against shape above
+      * if first bead, then test against upper boundary
+    * down
+      * test against shape below
+      * if last bead, then test against lower boundary
