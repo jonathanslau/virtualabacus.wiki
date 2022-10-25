@@ -28,7 +28,7 @@
 * ~~function to prevent collision (do not want overlapping beads) 2022/10/25~~
   * however, if beads are up against each other, then the moving bead should also move the bead it is coming into contact with
   * will have to adjust top and bottom y boundaries due to the issue created by the rotations
-* lock the available movement to only the y plane (up and down)
+* ~~lock the available movement to only the y plane (up and down) 2022/10/25~~
 * generate 4 columns of objects, 5 each
 * generate a static horizontal line that separates the top bead from the bottom 4
 * generate a static outline that confines the beads
