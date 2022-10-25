@@ -25,7 +25,7 @@
 * investigate and adjust for touch offsets (to improve perceived lag?)
 * ~~go back and use const/let instead of var for variable declarations 2022/10/25~~
 * ~~adjust code to generate multiple canvas objects and keep their coordinates and sizes tracked in an array 2022/10/24~~
-* function to prevent collision (do not want overlapping beads)
+* ~~function to prevent collision (do not want overlapping beads) 2022/10/25~~
   * however, if beads are up against each other, then the moving bead should also move the bead it is coming into contact with
   * will have to adjust top and bottom y boundaries due to the issue created by the rotations
 * lock the available movement to only the y plane (up and down)
