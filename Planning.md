@@ -23,6 +23,7 @@
   * this means that there will be a small area that looks like it is part of the bead, but will not respond to movement, and vice versa
   * probably ok for now
 * investigate and adjust for touch offsets (to improve perceived lag?)
+* go back and use const/let instead of var for variable declarations
 * ~~adjust code to generate multiple canvas objects and keep their coordinates and sizes tracked in an array 2022/10/24~~
 * function to prevent collision (do not want overlapping beads)
   * however, if beads are up against each other, then the moving bead should also move the bead it is coming into contact with
