@@ -29,12 +29,16 @@
   * ~~however, if beads are up against each other, then the moving bead should also move the bead it is coming into contact with 2022/10/25~~
   * ~~will have to adjust top and bottom y boundaries due to the issue created by the rotations 2022/10/25~~
 * ~~lock the available movement to only the y plane (up and down) 2022/10/25~~
-* investigate how to handle multi touch (need to at least handle 2 touches at the same time)
+* ~~investigate how to handle multi touch (need to at least handle 2 touches at the same time) 2022/10/26~~
   * long term: implement a better solution to handle input device type/display layouts
 * generate a static outline that confines the beads
 * generate a static horizontal line that separates the top bead from the bottom 4
   * figure out best way to incorporate the static boundary logic within existing functions
 * generate 4 columns of objects, 5 each
+  * Include column, row field in existing context array
+  * Adjust functions to use these new fields, only search against current column
+  * Create loop function to populate array
+  * Work on app layout
 * write a function that tracks current position of beads and passes an integer value
   * change bead colour when "active"
 * write a function that aggregates all individual integers from beads to arrive at a total for the abacus
