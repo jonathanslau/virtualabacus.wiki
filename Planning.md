@@ -30,6 +30,7 @@
   * ~~will have to adjust top and bottom y boundaries due to the issue created by the rotations 2022/10/25~~
 * ~~lock the available movement to only the y plane (up and down) 2022/10/25~~
 * investigate how to handle multi touch (need to at least handle 2 touches at the same time)
+  * long term: implement a better solution to handle input device type/display layouts
 * generate a static outline that confines the beads
 * generate a static horizontal line that separates the top bead from the bottom 4
   * figure out best way to incorporate the static boundary logic within existing functions
