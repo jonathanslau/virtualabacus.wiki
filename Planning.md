@@ -34,8 +34,8 @@
 * generate a static outline that confines the beads
   * Update collision detection to account for boundaries
   * figure out best way to incorporate the static boundary logic within existing functions
-* ~~generate 4 columns of objects, 5 each
-  * Include column, row field in existing context array 2022/10/27~~
+* ~~generate 4 columns of objects, 5 each~~
+  * ~~Include column, row field in existing context array 2022/10/27~~
   * ~~Adjust functions to use these new fields, only search against current column 202/10/27~~
   * ~~Create loop function to populate array~~
   * Work on app layout
