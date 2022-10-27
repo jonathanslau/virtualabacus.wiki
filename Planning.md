@@ -19,9 +19,9 @@
 * ~~change rectangle to a reddish/brown 2022/10/24~~
 * ~~change rectangle shape to diamond to be "close enough" to abacus beads (for the moment) 2022/10/24~~
   * ~~achieve this by rotating the shape 45 degrees, but it requires first translating center point to the shape's center point~~
-  * the underlying "hitbox" for detecting movement will remain a square, but the image is rotated 45 degrees
-  * this means that there will be a small area that looks like it is part of the bead, but will not respond to movement, and vice versa
-  * probably ok for now
+  * ~~the underlying "hitbox" for detecting movement will remain a square, but the image is rotated 45 degrees~~
+  * ~~this means that there will be a small area that looks like it is part of the bead, but will not respond to movement, and vice versa~~
+  * ~~probably ok for now~~ adjusted 2022/10/27
 * investigate and adjust for touch offsets (to improve perceived lag?)
 * ~~go back and use const/let instead of var for variable declarations 2022/10/25~~
 * ~~adjust code to generate multiple canvas objects and keep their coordinates and sizes tracked in an array 2022/10/24~~
@@ -32,12 +32,12 @@
 * ~~investigate how to handle multi touch (need to at least handle 2 touches at the same time) 2022/10/26~~
   * long term: implement a better solution to handle input device type/display layouts
 * generate a static outline that confines the beads
-* generate a static horizontal line that separates the top bead from the bottom 4
+  * Update collision detection to account for boundaries
   * figure out best way to incorporate the static boundary logic within existing functions
-* generate 4 columns of objects, 5 each
-  * Include column, row field in existing context array
-  * Adjust functions to use these new fields, only search against current column
-  * Create loop function to populate array
+* ~~generate 4 columns of objects, 5 each
+  * Include column, row field in existing context array 2022/10/27~~
+  * ~~Adjust functions to use these new fields, only search against current column 202/10/27~~
+  * ~~Create loop function to populate array~~
   * Work on app layout
 * write a function that tracks current position of beads and passes an integer value
   * change bead colour when "active"
