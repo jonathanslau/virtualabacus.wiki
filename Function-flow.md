@@ -21,8 +21,11 @@ On mouse event
       * test against shape above
       * if first bead, then test against upper boundary
       * 2nd bead: test against middle boundary
+        * if touching middle boundary, then count val
+        * need logic for beads 3-5 to count val
     * down
       * first bead: test against middle boundary
+        * if touching middle boundary, then count val
       * test against shape below
       * if last bead, then test against lower boundary
     * while against boundary, stop or reverse all movement (dy)
