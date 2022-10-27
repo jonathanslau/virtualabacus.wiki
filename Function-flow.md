@@ -20,6 +20,9 @@ On mouse event
     * up
       * test against shape above
       * if first bead, then test against upper boundary
+      * 2nd bead: test against middle boundary
     * down
+      * first bead: test against middle boundary
       * test against shape below
       * if last bead, then test against lower boundary
+    * while against boundary, stop or reverse all movement (dy)
