@@ -1,6 +1,6 @@
 Initial load
 * define all variables
-* run draw_shapes() which draws all abacus beads
+* run draw_shapes() which draws all abacus beads, boundaries, and counter
 
 On mouse event
 * mouse down
@@ -13,8 +13,7 @@ On mouse event
     * log current position of mouse, x, y
     * calculate difference in position from starting x, y
     * test for collision by calling is_shape_colliding()
-      * if colliding, then keep x, y position updated, but do not redraw
-
+      * if colliding, then work out which beads need to be moved 
 
 * collision logic
   * are we going up or down?
