@@ -15,7 +15,7 @@
 # Programming Chunks
 ## current state 2022/10/23
 * single red block on 2d canvas that is movable by mouse or touch, movable on x and y
-## to get to a functional virtual abacus
+## to get to a functional virtual abacus 2022/10/27
 * ~~change rectangle to a reddish/brown 2022/10/24~~
 * ~~change rectangle shape to diamond to be "close enough" to abacus beads (for the moment) 2022/10/24~~
   * ~~achieve this by rotating the shape 45 degrees, but it requires first translating center point to the shape's center point~~
@@ -44,5 +44,5 @@
   * test whether it is in the right position by comparing its current y position to its min_y (max_y for first row of beads)
   * change bead colour when "active"
 * ~~write a function that aggregates all individual integers from beads to arrive at a total for the abacus 2022/10/27~~
-## to get to the path practice section
-* tbd
+## to get to the path practice section 2022/10/28
+* carve out enough space in the top part of the screen for a questions section
