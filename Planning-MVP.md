@@ -31,16 +31,18 @@
 * ~~lock the available movement to only the y plane (up and down) 2022/10/25~~
 * ~~investigate how to handle multi touch (need to at least handle 2 touches at the same time) 2022/10/26~~
   * long term: implement a better solution to handle input device type/display layouts
-* generate a static outline that confines the beads
-  * Update collision detection to account for boundaries
-  * figure out best way to incorporate the static boundary logic within existing functions
+* ~~generate a static outline that confines the beads 2022/10/27~~
+  * ~~Update collision detection to account for boundaries 2022/10/27~~
+  * ~~figure out best way to incorporate the static boundary logic within existing functions 2022/10/27~~
 * ~~generate 4 columns of objects, 5 each~~
   * ~~Include column, row field in existing context array 2022/10/27~~
-  * ~~Adjust functions to use these new fields, only search against current column 202/10/27~~
+  * ~~Adjust functions to use these new fields, only search against current column 2022/10/27~~
   * ~~Create loop function to populate array~~
   * Work on app layout
-* write a function that tracks current position of beads and passes an integer value
+* ~~write a function that tracks current position of beads and passes an integer value 2022/10/27~~
+  * each bead in the ctxs array has a predefined value that is counted if it is in the correct position
+  * test whether it is in the right position by comparing its current y position to its min_y (max_y for first row of beads)
   * change bead colour when "active"
-* write a function that aggregates all individual integers from beads to arrive at a total for the abacus
+* ~~write a function that aggregates all individual integers from beads to arrive at a total for the abacus 2022/10/27~~
 ## to get to the path practice section
 * tbd
