@@ -15,7 +15,12 @@ On mouse event
     * test for collision by calling is_shape_colliding()
       * if colliding, then work out which beads need to be moved 
 
-* collision logic
+* collision (with boundaries) logic is_boundary_colliding()
+  * test bead, depending on direction, against a predefined min_y/max_y the shape can go to
+  * if touching, then is_bound = true
+  * makes some logic in is_shape_colliding() obsolete
+
+* collision (with shapes) logic is_shape_colliding()
   * are we going up or down?
     * up
       * test against shape above
