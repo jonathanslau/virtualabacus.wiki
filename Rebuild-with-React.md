@@ -21,3 +21,4 @@
     * mouse move handler fires very frequently, and fires even more frequently with multiple touch points
     * finally figured out that setState was lagging behind, not making the necessary updates before instances of variables holding the updates were wiped
     * hacky solution: extra variable to hold a queue of changes (queued_dY), which was added to the temp arr for setState every time. only cleared when I was sure that setState actually fired (function to queued_dY = 0) within the setState function
+    * replace with { useState }
